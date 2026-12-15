@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+.venv311/
+venv/
+__pycache__/
+*.pyc
+
+# Editor / macOS
+.idea/
+.vscode/
+.DS_Store
+
+# Large or generated files
+*.pt
+runs/
+dataset_raw/
+waste_dataset/
+backup_v1/
+*.mov
+*.MOV
+*.mp4

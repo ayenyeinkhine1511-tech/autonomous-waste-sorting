@@ -1,0 +1,103 @@
+timestamp,setup,object,light,expected,sent,correct,detected_classes,top_confidence,inference_ms,model_call_ms,fps
+2026-12-15T16:54:18,practice-no-arduino,bottle,bright,R,R,1,bottle,0.91,33.1,35.2,15.1
+2026-12-15T16:54:19,practice-no-arduino,bottle,bright,R,R,1,bottle,0.92,33.0,35.2,15.1
+2026-12-15T16:54:29,practice-no-arduino,bottle,bright,R,R,1,bottle,0.81,31.6,33.4,15.2
+2026-12-15T16:54:45,practice-no-arduino,bottle,bright,R,U,0,cup;cell phone,0.61,32.8,34.7,15.1
+2026-12-15T16:55:30,practice-no-arduino,bottle,bright,R,R,1,bottle;bottle,0.94,32.9,34.9,15.1
+2026-12-15T16:55:45,practice-no-arduino,bottle,bright,R,U,0,cup,0.40,32.3,34.2,15.2
+2026-12-15T16:56:12,practice-no-arduino,bottle,bright,R,R,1,bottle,0.83,32.2,34.0,15.2
+2026-12-15T16:56:13,practice-no-arduino,bottle,bright,R,R,1,bottle;bottle,0.74,31.8,33.6,15.2
+2026-12-15T16:56:22,practice-no-arduino,bottle,bright,R,N,0,none,0.00,31.4,33.3,15.2
+2026-12-15T16:56:24,practice-no-arduino,bottle,bright,R,U,0,remote,0.56,32.2,34.2,15.1
+2026-12-15T16:56:35,practice-no-arduino,bottle,bright,R,R,1,bottle,0.71,32.9,34.6,15.1
+2026-12-15T16:56:45,practice-no-arduino,bottle,bright,R,R,1,bottle,0.80,32.1,34.1,15.1
+2026-12-15T16:56:58,practice-no-arduino,bottle,bright,R,R,1,bottle,0.51,32.1,34.0,15.2
+2026-12-15T16:57:06,practice-no-arduino,bottle,bright,R,R,1,bottle,0.90,32.1,34.0,15.0
+2026-12-15T16:57:41,practice-no-arduino,bottle,bright,R,R,1,bottle,0.75,32.2,33.9,15.2
+2026-12-15T16:57:49,practice-no-arduino,bottle,bright,R,R,1,bottle;bottle;bottle;bottle,0.88,32.9,34.7,15.2
+2026-12-15T16:58:05,practice-no-arduino,bottle,bright,R,R,1,bottle;bottle;bottle;bottle,0.91,33.2,35.0,15.1
+2026-12-15T16:58:31,practice-no-arduino,bottle,bright,R,R,1,bottle;bottle;bottle,0.93,34.4,36.5,15.1
+2026-12-15T16:59:09,practice-no-arduino,bottle,bright,R,R,1,bottle;bottle;bottle,0.94,33.0,35.0,15.1
+2026-12-15T16:59:25,practice-no-arduino,bottle,bright,R,R,1,bottle;bottle;bottle,0.93,30.9,32.6,15.2
+2026-12-15T17:03:02,practice-no-arduino,can,bright,R,U,0,cup,0.75,32.1,33.6,15.2
+2026-12-15T17:03:11,practice-no-arduino,can,bright,R,R,1,bottle,0.71,31.5,33.0,15.1
+2026-12-15T17:03:23,practice-no-arduino,can,bright,R,U,0,cell phone,0.54,31.5,33.2,15.2
+2026-12-15T17:03:43,practice-no-arduino,can,bright,R,R,1,bottle,0.83,31.4,32.9,15.2
+2026-12-15T17:03:51,practice-no-arduino,can,bright,R,U,0,cup,0.91,31.5,33.1,15.2
+2026-12-15T17:03:55,practice-no-arduino,can,bright,R,U,0,cup,0.44,32.4,34.2,15.1
+2026-12-15T17:04:10,practice-no-arduino,can,bright,R,U,0,cell phone,0.71,34.5,36.2,15.1
+2026-12-15T17:04:19,practice-no-arduino,can,bright,R,C,0,frisbee,0.78,32.7,34.6,15.1
+2026-12-15T17:05:20,practice-no-arduino,can,bright,R,U,0,remote;cell phone,0.48,32.7,34.5,15.2
+2026-12-15T17:05:22,practice-no-arduino,can,bright,R,N,0,none,0.00,35.2,36.7,15.1
+2026-12-15T17:06:13,practice-no-arduino,can,bright,R,U,0,cell phone,0.65,35.1,37.3,15.2
+2026-12-15T17:06:21,practice-no-arduino,can,bright,R,R,1,book,0.40,34.4,36.8,15.2
+2026-12-15T17:07:32,practice-no-arduino,can,bright,R,U,0,cell phone,0.50,32.5,34.1,15.1
+2026-12-15T17:07:35,practice-no-arduino,can,bright,R,N,0,none,0.00,31.9,33.4,15.2
+2026-12-15T17:07:37,practice-no-arduino,can,bright,R,U,0,cell phone,0.40,30.4,32.2,15.2
+2026-12-15T17:07:51,practice-no-arduino,can,bright,R,U,0,clock,0.49,32.3,34.0,15.1
+2026-12-15T17:07:53,practice-no-arduino,can,bright,R,U,0,clock,0.47,31.2,32.9,15.2
+2026-12-15T17:07:54,practice-no-arduino,can,bright,R,U,0,clock,0.48,31.1,32.8,15.2
+2026-12-15T17:07:55,practice-no-arduino,can,bright,R,U,0,clock,0.52,32.6,34.4,15.1
+2026-12-15T17:07:56,practice-no-arduino,can,bright,R,N,0,none,0.00,32.7,34.2,15.1
+2026-12-15T17:10:38,practice-no-arduino,paper,bright,R,R,1,book,0.50,31.8,33.5,15.2
+2026-12-15T17:10:44,practice-no-arduino,paper,bright,R,R,1,book,0.69,35.0,37.2,15.1
+2026-12-15T17:11:51,practice-no-arduino,paper,bright,R,U,0,remote,0.61,30.9,33.2,15.1
+2026-12-15T17:13:20,practice-no-arduino,paper,bright,R,R,1,book,0.58,33.4,35.9,15.1
+2026-12-15T17:13:26,practice-no-arduino,paper,bright,R,R,1,book,0.58,35.0,37.5,15.1
+2026-12-15T17:13:47,practice-no-arduino,paper,bright,R,B,0,book;cell phone;cell phone,0.65,37.0,39.0,15.1
+2026-12-15T17:13:49,practice-no-arduino,paper,bright,R,B,0,cell phone;book;cell phone,0.70,34.9,36.7,15.1
+2026-12-15T17:14:02,practice-no-arduino,paper,bright,R,R,1,book,0.71,33.9,35.3,15.2
+2026-12-15T17:14:10,practice-no-arduino,paper,bright,R,R,1,book,0.60,33.7,35.4,15.2
+2026-12-15T17:15:26,practice-no-arduino,paper,bright,R,R,1,book,0.41,36.3,38.8,15.2
+2026-12-15T17:15:27,practice-no-arduino,paper,bright,R,R,1,book,0.65,35.1,37.2,15.2
+2026-12-15T17:15:28,practice-no-arduino,paper,bright,R,R,1,book,0.40,35.8,38.5,15.2
+2026-12-15T17:15:28,practice-no-arduino,paper,bright,R,N,0,none,0.00,38.6,40.7,15.1
+2026-12-15T17:15:28,practice-no-arduino,paper,bright,R,R,1,book,0.42,37.4,39.0,15.2
+2026-12-15T17:15:28,practice-no-arduino,paper,bright,R,R,1,book,0.46,42.2,44.1,15.1
+2026-12-15T17:15:28,practice-no-arduino,paper,bright,R,R,1,book,0.48,44.9,47.0,15.0
+2026-12-15T17:15:37,practice-no-arduino,paper,bright,R,U,0,cell phone,0.58,37.1,38.7,15.2
+2026-12-15T17:15:38,practice-no-arduino,paper,bright,R,U,0,cell phone,0.59,32.7,34.5,15.2
+2026-12-15T17:15:39,practice-no-arduino,paper,bright,R,N,0,none,0.00,33.6,35.5,15.2
+2026-12-15T17:15:40,practice-no-arduino,paper,bright,R,N,0,none,0.00,34.4,36.1,15.2
+2026-12-15T17:18:12,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.2,34.8,15.1
+2026-12-15T17:18:13,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.2,34.0,15.1
+2026-12-15T17:18:13,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.3,34.0,15.2
+2026-12-15T17:18:13,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.6,35.3,15.1
+2026-12-15T17:18:20,practice-no-arduino,nothing,bright,N,N,1,none,0.00,31.8,33.5,15.2
+2026-12-15T17:18:26,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.0,34.8,15.2
+2026-12-15T17:18:36,practice-no-arduino,nothing,bright,N,N,1,none,0.00,31.9,33.7,15.0
+2026-12-15T17:18:39,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.3,33.9,15.2
+2026-12-15T17:18:44,practice-no-arduino,nothing,bright,N,N,1,none,0.00,31.5,33.4,15.2
+2026-12-15T17:18:48,practice-no-arduino,nothing,bright,N,N,1,none,0.00,31.8,33.7,15.2
+2026-12-15T17:19:00,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.7,35.5,15.1
+2026-12-15T17:19:04,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.7,34.5,15.2
+2026-12-15T17:19:07,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.8,34.6,15.2
+2026-12-15T17:19:10,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.8,34.9,15.1
+2026-12-15T17:19:14,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.1,34.8,15.2
+2026-12-15T17:19:21,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.7,34.5,15.1
+2026-12-15T17:19:23,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.8,35.8,15.1
+2026-12-15T17:19:25,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.5,34.3,15.2
+2026-12-15T17:19:27,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.3,34.1,15.2
+2026-12-15T17:19:28,practice-no-arduino,nothing,bright,N,N,1,none,0.00,32.1,34.0,15.2
+2026-12-15T17:19:28,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.0,34.9,15.2
+2026-12-15T17:19:28,practice-no-arduino,nothing,bright,N,N,1,none,0.00,34.4,36.2,15.1
+2026-12-15T17:19:28,practice-no-arduino,nothing,bright,N,N,1,none,0.00,36.4,38.1,15.1
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.8,35.7,15.2
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,34.4,36.2,15.2
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.4,35.0,15.2
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.6,35.6,15.2
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.0,34.6,15.2
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.7,35.3,15.2
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,36.5,38.1,15.1
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,36.1,37.8,15.1
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,34.9,36.8,15.1
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,36.4,38.2,15.1
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,35.9,37.6,15.1
+2026-12-15T17:19:29,practice-no-arduino,nothing,bright,N,N,1,none,0.00,34.8,36.7,15.1
+2026-12-15T17:19:30,practice-no-arduino,nothing,bright,N,N,1,none,0.00,34.6,36.2,15.2
+2026-12-15T17:19:30,practice-no-arduino,nothing,bright,N,N,1,none,0.00,36.1,37.8,15.1
+2026-12-15T17:19:30,practice-no-arduino,nothing,bright,N,N,1,none,0.00,36.4,38.2,15.1
+2026-12-15T17:19:30,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.8,35.4,15.2
+2026-12-15T17:19:30,practice-no-arduino,nothing,bright,N,N,1,none,0.00,36.0,37.8,15.1
+2026-12-15T17:19:30,practice-no-arduino,nothing,bright,N,N,1,none,0.00,35.9,37.6,15.1
+2026-12-15T17:19:35,practice-no-arduino,nothing,bright,N,N,1,none,0.00,33.7,35.9,15.1
